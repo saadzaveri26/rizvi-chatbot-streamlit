@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Secrets (local testing) - DO NOT commit actual keys
+.streamlit/secrets.toml
+.env
+
+# Google Cloud key file - DO NOT commit this file
+google_cloud_key.json
+*.json # More general rule, adjust if you NEED other json files
+
+# IDE / OS files
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Log files
+*.log
